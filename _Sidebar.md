@@ -1,4 +1,4 @@
-123
-Ghhhjgg
-Ggjjjhf
-Hgfgjjg
+* 123 [New Page](https://github.com/scream3r/cors/wiki/Title)
+* Ghhhjgg
+* Ggjjjhf
+* Hgfgjjg
